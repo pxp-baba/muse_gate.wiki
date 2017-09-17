@@ -2,6 +2,14 @@
 
 [[DBのデータ型について]] はこちらを参照。
 
+Railsのテーブル作成機能を利用するので、全てのテーブルに下記のカラムが追加で定義される。
+
+| name       | type     | note         |
+| ----       | ----     | ----         |
+| id         | int      |              |
+| created_at | datetime | 作成された日時 |
+| updated_at | datetime | 更新された日時 |
+
 ## アカウント
 
 | name | type | note |
@@ -15,6 +23,8 @@
 | name | type | note |
 | ---- | ---- | ---- |
 | アカウント | reference ||
+| 名前 | string ||
+| 住所 | reference ||
 | 決済トークン | string | 決済APIについて調査(あとで) |
 
 ## 部屋
