@@ -79,4 +79,5 @@ Railsのテーブル作成機能を利用するので、全てのテーブルに
 | プラン | reference ||
 | ゲスト | reference ||
 | 開始時刻 | datetime ||
+| 終了時刻 | datetime ||
 | 説明 | text ||
