@@ -31,8 +31,9 @@ Railsのテーブル作成機能を利用するので、全てのテーブルに
 
 | name | type | note |
 | ---- | ---- | ---- |
+| 名前 | string |     |
 | ホスト | reference ||
-| 説明 | string ||
+| 説明 | text | 省略可 |
 | 住所 | reference ||
 | ピアノ有無 | bool ||
 
@@ -65,10 +66,11 @@ Railsのテーブル作成機能を利用するので、全てのテーブルに
 
 | name | type | note |
 | ---- | ---- | ---- |
+| 名前 | string |    |
 | 部屋 | reference ||
 | 時間 | int | 単位は hour |
 | 価格 | int ||
-| 説明 | text ||
+| 説明 | text | 省略可 |
 
 「4時間2000円」「8時間3000円(割引)」などを想定
 
