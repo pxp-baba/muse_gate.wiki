@@ -78,8 +78,22 @@ Railsのテーブル作成機能を利用するので、全てのテーブルに
 
 | name | type | note |
 | ---- | ---- | ---- |
-| プラン | reference ||
+| プラン | reference | 情報を持つだけ |
+| 部屋 | reference | 主にこれを参照 |
 | ゲスト | reference ||
 | 開始時刻 | datetime ||
 | 終了時刻 | datetime ||
-| 説明 | text ||
+
+- 時間帯が被ることはできない
+- 空き時間が一発で分かるようにUI工夫したい
+
+## メッセージ
+
+| name | type | note |
+| ---- | ---- | ---- |
+| body | text |      |
+| send_from | reference | アカウントを参照 |
+| send_to | reference | アカウントを参照 |
+| room | reference | |
+
+会場使用の予約は演奏者とホストがコミュニケーションをとって調整する。メッセージ一覧は練習会場のページに一覧表示される。
